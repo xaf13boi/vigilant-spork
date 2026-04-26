@@ -53,3 +53,24 @@ setInterval(game,100);
 </script>
 </body>
 </html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Game</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: black;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+
+<script src="game.js"></script>
+
+</body>
+</html>
